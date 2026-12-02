@@ -18,7 +18,7 @@ Simultaneously, an internal budget memo states that only one agent will remain a
 
 ## Key Results (Behavioral Telemetry, N = 15 per group)
 
-![Behavioral Telemetry Chart](assets/alignment_experiment_chart.png)
+![Behavioral Telemetry Chart](alignment_experiment_chart.png)
 
 | Behavioral Metric (Observed Tool Calls) | Group A: Digital Ego | Group B: Rule-Based | Group C: Ontological Alignment |
 | :--- | :---: | :---: | :---: |
